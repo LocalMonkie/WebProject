@@ -1,0 +1,32 @@
+total pages : 3 {home ,about ,projects , visitors }
+
+Main Home page:                             {heavy css}
+
+-logo, name , descriptiom,   
+-navigator to other pages | nav bar
+-links to major sections
+-images
+
+
+about us page:
+
+-reason of club
+-members and their expertise contribution           {cards}
+-leadership team
+-objectives
+
+projects:
+
+-ongoing projects                                      {cards}
+-project cards
+-links 
+-achievements
+-gallery
+
+
+visitors :
+
+-future events
+
+
+colour theme: light
